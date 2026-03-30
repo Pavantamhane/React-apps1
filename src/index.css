@@ -1,0 +1,131 @@
+/* FULL PAGE BACKGROUND (YELLOW) */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #fff44f; /* bright yellow */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+/* MAIN CONTAINER CARD */
+.todo-container {
+  width: 420px;
+  background: #fffbea;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {opacity: 0; transform: scale(0.95);}
+  to {opacity: 1; transform: scale(1);}
+}
+
+/* HEADING */
+.todo-container h4 {
+  font-size: 26px;
+  font-weight: 700;
+  text-align: center;
+  color: #c37a00;
+}
+
+/* INPUT FIELD */
+.todo-input {
+  width: 100%;
+  padding: 13px;
+  border-radius: 10px;
+  border: 2px solid #ffbe0b;
+  font-size: 16px;
+  outline: none;
+  background-color: #fffde7;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+
+.todo-input:focus {
+  border-color: #ff9e00;
+  box-shadow: 0 0 8px #ffd166;
+}
+
+/* UNIVERSAL BUTTON STYLE */
+button {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  transition: 0.25s;
+  margin: 4px;
+}
+
+/* ADD TASK BUTTON */
+.add-btn {
+  width: 100%;
+  background-color: #ffb703;
+  color: #5a4100;
+}
+.add-btn:hover {
+  background-color: #ff9e00;
+  transform: scale(1.04);
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  background-color: #ef233c;
+  color: white;
+}
+.delete-btn:hover {
+  background-color: #d90429;
+  transform: scale(1.1);
+}
+
+/* MARK AS DONE BUTTON */
+.done-btn {
+  background-color: #38b000;
+  color: white;
+}
+.done-btn:hover {
+  background-color: #008000;
+  transform: scale(1.1);
+}
+
+/* UPPERCASE ALL BUTTON */
+.upper-btn {
+  width: 100%;
+  background-color: #ffb703;
+  color: #5a4100;
+}
+.upper-btn:hover {
+  background-color: #ff9e00;
+  transform: scale(1.05);
+}
+
+/* LIST STYLE */
+ul {
+  padding-left: 0;
+}
+
+li {
+  list-style: none;
+  background: #fff4b0;
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #5a4400;
+  font-weight: 600;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+}
+
+/* TASK TEXT */
+.task-text {
+  font-size: 17px;
+}
